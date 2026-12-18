@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bucket BooKee</title>
+<meta name="claude:search" content="A one-page, phone-first landing page for a local cleaning supply seller. Visitors see the mascot logo, a short price list of detergent buckets, pods, scent beads and household cleaners, and big call and text buttons. Bold electric blue and tangerine colors, like a neighborhood flyer turned into a small business website.">
+<meta name="description" content="Laundry detergent by the bucket, pods, scent beads and cleaning supplies. Pickup or delivery in Norfolk, Virginia Beach and Chesapeake. Call or text Curtis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+  --blue:#123BAA;--tan:#FF671F;--navy:#14213D;--white:#fff;
+  --bg:#fff;--ink:#14213D;--soft:#eef2fc;--line:#d5ddf3;--muted:#4a5677}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 18px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;padding-bottom:88px}
+h1,h2{font-family:"Lilita One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:640px;margin:0 auto;padding:0 18px}
+
+.top{background:#fff;text-align:center;padding:14px 0 6px}
+.top img{width:min(78vw,360px);height:auto;display:block;margin:0 auto}
+
+.hero{background:var(--blue);color:#fff;padding:26px 0 30px;text-align:center}
+.hero h1{font-size:clamp(34px,9.5vw,50px)}
+.hero h1 span{display:block}
+.hero p{margin:14px auto 22px;max-width:30em;color:#e4eaff}
+.btns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:60px;border-radius:14px;font:800 20px/1 Nunito,sans-serif;text-decoration:none;border:3px solid transparent}
+.btn svg{width:24px;height:24px;flex:none}
+.call{background:var(--tan);color:#fff}
+.text{background:#fff;color:var(--blue);border-color:#fff}
+.hero .num{margin:14px 0 0;font-size:20px;color:#fff}
+.hero .num b{letter-spacing:.02em}
+.btn:focus-visible,a:focus-visible{outline:3px solid #ffd2bd;outline-offset:3px}
+
+section{padding:34px 0}
+h2{font-size:clamp(30px,8vw,42px);color:var(--blue)}
+.lead{margin:6px 0 18px;color:var(--muted)}
+
+.group{margin:0 0 16px;border:2px solid var(--line);border-radius:16px;overflow:hidden}
+.group h3{margin:0;padding:10px 16px;background:var(--blue);color:#fff;font:800 16px/1.2 Nunito,sans-serif}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.row small{display:block;font-size:14px;color:var(--muted)}
+.price{font:400 26px/1 "Lilita One",sans-serif;color:var(--tan);white-space:nowrap}
+.price.tbd{font:800 14px/1 Nunito,sans-serif;color:var(--muted);border:2px dashed var(--line);border-radius:8px;padding:7px 9px}
+.note{font-size:14px;color:var(--muted);margin:4px 0 0}
+
+.compare{background:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:14px 0 0;list-style:none}
+.chips li{background:var(--bg);border:2px solid var(--c);color:var(--c);border-radius:999px;padding:6px 14px;font-size:16px;font-weight:800}
+
+.talk{background:var(--blue);color:#fff}
+.talk h2{color:#fff!important}
+.facts{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:12px}
+.facts li{display:flex;gap:12px;align-items:flex-start}
+.facts svg{width:26px;height:26px;flex:none;color:var(--tan);margin-top:1px}
+.talk .num{text-align:center;margin:14px 0 0;font-size:20px}
+.quip{margin:26px 0 0;text-align:center;font-style:italic;color:#e4eaff}
+
+footer{background:#fff;color:var(--ink);text-align:center;padding:30px 0 26px;border-top:6px solid var(--tan)}
+.bye{font:400 clamp(36px,11vw,54px)/1 "Lilita One",sans-serif;color:var(--blue)}
+.tag{margin:10px 0 18px}
+.legal{font-size:13px;line-height:1.45;color:var(--muted);max-width:34em;margin:0 auto}
+
+.dock{position:fixed;left:0;right:0;bottom:0;background:var(--blue);padding:10px 12px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.25);z-index:5}
+.dock .btns{max-width:640px;margin:0 auto}
+.dock .btn{min-height:56px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <img src="logo.webp" width="720" height="720" alt="Bucket BooKee. The plug for your suds. A smiling blue bucket mascot giving a peace sign.">
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1><span>You got laundry.</span><span>I got soap.</span><span>Let's talk.</span></h1>
+    <p>Affordable cleaning essentials for your home or business. From five-gallon buckets to everyday cleaning supplies, I've got you covered. Pickup or delivery in Norfolk, Virginia Beach and Chesapeake.</p>
+    <div class="btns">
+      <a class="btn call" href="tel:+17733199322"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call</a>
+      <a class="btn text" href="sms:+17733199322"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zM7 9h10v2H7V9zm6 5H7v-2h6v2zm4-6H7V6h10v2z"/></svg>Text</a>
+    </div>
+    <p class="num">Curtis <b>773-319-9322</b></p>
+  </div>
+</div>
+
+<section id="prices">
+  <div class="wrap">
+    <h2>Big buckets. Lil prices.</h2>
+    <p class="lead">Not little prices....Lil prices.</p>
+
+    <div class="group">
+      <h3>Laundry detergent</h3>
+      <div class="row"><div>5-gallon bucket</div><div class="price">$45</div></div>
+      <div class="row"><div>1-gallon bottle</div><div class="price">$10</div></div>
+    </div>
+
+    <div class="group">
+      <h3>Laundry extras</h3>
+      <div class="row"><div>Laundry pods<small>per 100</small></div><div class="price tbd">Price TBD</div></div>
+      <div class="row"><div>Scent beads<small>per bucket</small></div><div class="price tbd">Price TBD</div></div>
+      <div class="row"><div>Crystals</div><div class="price tbd">Price TBD</div></div>
+    </div>
+
+    <div class="group">
+      <h3>Around the house</h3>
+      <div class="row"><div>Dish soap</div><div class="price tbd">Price TBD</div></div>
+      <div class="row"><div>Bleach</div><div class="price tbd">Price TBD</div></div>
+      <div class="row"><div>Degreaser</div><div class="price tbd">Price TBD</div></div>
+    </div>
+    <p class="note">Mockup: "Price TBD" items are placeholders until prices are confirmed.</p>
+  </div>
+</section>
+
+<section class="compare">
+  <div class="wrap">
+    <h2>Compare to</h2>
+    <p class="lead" style="margin-bottom:0">Scents you already know.</p>
+    <ul class="chips">
+      <li style="--c:#E0570F">Tide Original</li><li style="--c:#0A78C2">Tide Breeze</li><li style="--c:#8A3FB5">Tide Downy</li><li style="--c:#2E8B1E">Gain Original</li>
+      <li style="--c:#4B33A8">Gain Moonlight Breeze</li><li style="--c:#00899C">Gain Island Fresh</li><li style="--c:#B0338F">Gain Downy</li><li style="--c:#0057B8">Dawn Dish Soap</li>
+    </ul>
+  </div>
+</section>
+
+<section class="talk" id="contact">
+  <div class="wrap">
+    <h2>Let's talk suds.</h2>
+    <ul class="facts">
+      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span>Norfolk, Virginia Beach and Chesapeake</span></li>
+      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 8h-3V4H3a2 2 0 0 0-2 2v11h2a3 3 0 0 0 6 0h6a3 3 0 0 0 6 0h2v-5l-3-4zM6 18.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm13.5-9 2 2.5H17V9.5h2.5zM18 18.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></svg><span>Pickup or delivery</span></li>
+      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/></svg><span>Cash, Cash App and Zelle accepted</span></li>
+    </ul>
+    <div class="btns">
+      <a class="btn call" href="tel:+17733199322">Call Curtis</a>
+      <a class="btn text" href="sms:+17733199322">Text Curtis</a>
+    </div>
+    <p class="num">773-319-9322</p>
+    <p class="quip">Don't need any today? You know what that means… more for me.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="bye">Two Fangers! ✌🏾</div>
+    <p class="tag">Bucket BooKee. The plug for your suds.</p>
+    <p class="legal">Tide, Gain, Downy and Dawn are trademarks of their respective owners. Bucket BooKee is independently owned and is not affiliated with, sponsored by or endorsed by those brands. "Compare to" refers to similar scents only.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Contact Curtis">
+  <div class="btns">
+    <a class="btn call" href="tel:+17733199322">Call</a>
+    <a class="btn text" href="sms:+17733199322">Text</a>
+  </div>
+</nav>
+
+</body>
+</html>
