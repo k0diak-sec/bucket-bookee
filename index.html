@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bucket BooKee</title>
-<meta name="claude:search" content="A one-page, phone-first landing page for a local cleaning supply seller. Visitors see the mascot logo, a short price list of detergent buckets, pods, scent beads and household cleaners, and big call and text buttons. Bold electric blue and tangerine colors, like a neighborhood flyer turned into a small business website.">
 <meta name="description" content="Laundry detergent by the bucket, pods, scent beads and cleaning supplies. Pickup or delivery in Norfolk, Virginia Beach and Chesapeake. Call or text Curtis.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,6 +43,8 @@ h2{font-size:clamp(30px,8vw,42px);color:var(--blue)}
 .row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-top:1px solid var(--line)}
 .row:first-of-type{border-top:0}
 .row small{display:block;font-size:14px;color:var(--muted)}
+.item{display:flex;align-items:center;gap:14px}
+.item img{width:84px;height:84px;flex:none;border-radius:12px;background:#fff;object-fit:contain}
 .price{font:400 26px/1 "Lilita One",sans-serif;color:var(--tan);white-space:nowrap}
 .price.tbd{font:800 14px/1 Nunito,sans-serif;color:var(--muted);border:2px dashed var(--line);border-radius:8px;padding:7px 9px}
 .note{font-size:14px;color:var(--muted);margin:4px 0 0}
@@ -94,32 +95,23 @@ footer{background:#fff;color:var(--ink);text-align:center;padding:30px 0 26px;bo
     <p class="lead">Not little prices....Lil prices.</p>
 
     <div class="group">
-      <h3>Laundry detergent</h3>
-      <div class="row"><div>5-gallon bucket</div><div class="price">$45</div></div>
-      <div class="row"><div>1-gallon bottle</div><div class="price">$10</div></div>
+      <h3>Laundry Detergent, Bleach, Fabric Softener, Dish Detergent</h3>
+      <div class="row"><div class="item"><img src="5-gallon-buckets-branded.webp" width="400" height="400" alt="Three 5-gallon Bucket BooKee buckets in green, blue and white, one with a pump"><div>5-Gallon Bucket</div></div><div class="price">$45</div></div>
     </div>
 
     <div class="group">
-      <h3>Laundry extras</h3>
-      <div class="row"><div>Laundry pods<small>per 100</small></div><div class="price tbd">Price TBD</div></div>
-      <div class="row"><div>Scent beads<small>per bucket</small></div><div class="price tbd">Price TBD</div></div>
-      <div class="row"><div>Crystals</div><div class="price tbd">Price TBD</div></div>
+      <h3>Laundry & Household Extras</h3>
+      <div class="row"><div class="item"><img src="laundry-pods-branded.webp" width="400" height="400" alt="Two bags of blue and green laundry pods with the Bucket BooKee label" loading="lazy"><div>Laundry Pods<small>per 100</small></div></div><div class="price">$20</div></div>
+      <div class="row"><div class="item"><img src="scent-beads-branded.webp" width="400" height="400" alt="Two buckets of yellow and peach scent beads with the Bucket BooKee label" loading="lazy"><div>Scent Beads<small>per bucket</small></div></div><div class="price">$35</div></div>
+      <div class="row"><div class="item"><img src="scent-crystals-branded.webp" width="400" height="400" alt="Two buckets of blue and purple scent crystals with the Bucket BooKee label" loading="lazy"><div>Scent Crystals<small>per bucket</small></div></div><div class="price">$40</div></div>
     </div>
-
-    <div class="group">
-      <h3>Around the house</h3>
-      <div class="row"><div>Dish soap</div><div class="price tbd">Price TBD</div></div>
-      <div class="row"><div>Bleach</div><div class="price tbd">Price TBD</div></div>
-      <div class="row"><div>Degreaser</div><div class="price tbd">Price TBD</div></div>
-    </div>
-    <p class="note">Mockup: "Price TBD" items are placeholders until prices are confirmed.</p>
   </div>
 </section>
 
 <section class="compare">
   <div class="wrap">
     <h2>Compare to</h2>
-    <p class="lead" style="margin-bottom:0">Scents you already know.</p>
+    <p class="lead" style="margin-bottom:0">Scents you're already used to.</p>
     <ul class="chips">
       <li style="--c:#E0570F">Tide Original</li><li style="--c:#0A78C2">Tide Breeze</li><li style="--c:#8A3FB5">Tide Downy</li><li style="--c:#2E8B1E">Gain Original</li>
       <li style="--c:#4B33A8">Gain Moonlight Breeze</li><li style="--c:#00899C">Gain Island Fresh</li><li style="--c:#B0338F">Gain Downy</li><li style="--c:#0057B8">Dawn Dish Soap</li>
